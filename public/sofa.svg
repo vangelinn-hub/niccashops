@@ -1,0 +1,7 @@
+<svg width="300" height="300" xmlns="http://www.w3.org/2000/svg">
+  <rect width="300" height="300" fill="#e8dcc8"/>
+  <rect x="50" y="50" width="200" height="150" fill="#c9a85c" rx="10"/>
+  <circle cx="150" cy="80" r="30" fill="#faf8f3"/>
+  <rect x="80" y="120" width="140" height="60" fill="#d4cbc0" rx="5"/>
+  <text x="150" y="250" font-size="20" text-anchor="middle" fill="#666">Modern Sofa</text>
+</svg>

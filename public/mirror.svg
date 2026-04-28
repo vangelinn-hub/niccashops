@@ -1,0 +1,8 @@
+<svg width="300" height="300" xmlns="http://www.w3.org/2000/svg">
+  <rect width="300" height="300" fill="#e8dcc8"/>
+  <path d="M 150 50 L 250 120 L 250 260 L 50 260 L 50 120 Z" fill="#d4cbc0"/>
+  <rect x="80" y="150" width="40" height="110" fill="#faf8f3"/>
+  <rect x="180" y="150" width="40" height="110" fill="#faf8f3"/>
+  <rect x="130" y="80" width="40" height="80" fill="#c9a85c" rx="5"/>
+  <text x="150" y="270" font-size="20" text-anchor="middle" fill="#666">Mirror</text>
+</svg>

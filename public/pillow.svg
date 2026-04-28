@@ -1,0 +1,8 @@
+<svg width="300" height="300" xmlns="http://www.w3.org/2000/svg">
+  <rect width="300" height="300" fill="#e8dcc8"/>
+  <circle cx="150" cy="120" r="70" fill="#d4cbc0"/>
+  <circle cx="150" cy="120" r="55" fill="#faf8f3"/>
+  <path d="M 120 100 Q 150 80 180 100" stroke="#c9a85c" stroke-width="3" fill="none"/>
+  <path d="M 120 140 Q 150 160 180 140" stroke="#a89968" stroke-width="3" fill="none"/>
+  <text x="150" y="250" font-size="20" text-anchor="middle" fill="#666">Pillow</text>
+</svg>
